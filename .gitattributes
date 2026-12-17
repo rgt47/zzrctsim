@@ -1,0 +1,3 @@
+# The render log is append-only and written on several machines; keep
+# both sides' rows on merge instead of raising a conflict.
+analysis/report/share/MANIFEST.md merge=union
